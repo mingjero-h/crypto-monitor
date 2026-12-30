@@ -1,0 +1,14 @@
+name = "funding-cp-line"
+main = "line_worker.mjs"
+compatibility_date = "2026-12-01"
+
+[triggers]
+crons = ["* * * * *"]
+
+[vars]
+# Replace this with the origin of your existing website, not the full page path.
+ALLOWED_ORIGIN = "https://mingjero-h.github.io"
+
+[[kv_namespaces]]
+binding = "FUNDING_KV"
+id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
